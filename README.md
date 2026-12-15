@@ -9,5 +9,3 @@ I am interested in grounded, fast, and generalizable robot learning from 2D visi
 🌐 [Website](https://lambdavi.github.io) · 🤖 [Latest project](https://lambdavi.github.io/gap/) · 🤗 [Hugging Face](https://huggingface.co/lambdavi) · 𝕏 [@BuosoDavide](https://x.com/BuosoDavide)
 
 <br clear="both" />
-
-[![Davide's GitHub stats](https://github-stats-extended.vercel.app/api?username=lambdavi&hide_rank=true)](https://github.com/stats-organization/github-stats-extended)
