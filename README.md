@@ -10,4 +10,4 @@ I am interested in grounded, fast, and generalizable robot learning from 2D visi
 
 <br clear="both" />
 
-[![Davide's GitHub stats](https://github-stats-extended.vercel.app/api?username=lambdavi)](https://github.com/stats-organization/github-stats-extended)
+[![Davide's GitHub stats](https://github-stats-extended.vercel.app/api?username=lambdavi&hide_rank=true)](https://github.com/stats-organization/github-stats-extended)
